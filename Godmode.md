@@ -1,1 +1,2 @@
 Like i metioned Godmode is from the DarkFlippers <a href="https://github.com/DarkFlippers/unleashed-firmware">unleashed-firmware</a>
+Easiest way is to connect your flipper to your computer via usb cable and use the <a href="https://github.com/DarkFlippers/unleashed-firmware/releases">webuploader </a>
