@@ -1,2 +1,2 @@
 Like i metioned Godmode is from the DarkFlippers <a href="https://github.com/DarkFlippers/unleashed-firmware">unleashed-firmware</a>
-Easiest way is to connect your flipper to your computer via usb cable and use the <a href="https://github.com/DarkFlippers/unleashed-firmware/releases">webuploader </a> you will se the link [Version with extra apps - Install via Web Updater](https://lab.flipper.net/?url=https://unleashedflip.com/fw_extra_apps/flipper-z-f7-update-unlshd-043e.tgz&channel=release-cfw&version=unlshd-043e)
+Easiest way is to connect your flipper to your computer via usb cable and use the <a href="https://github.com/DarkFlippers/unleashed-firmware/releases">webuploader </a> you will se the link [Version with extra apps - Install via Web Updater]()
