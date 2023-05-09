@@ -1,5 +1,5 @@
 To be able to save pcaps on the installed sd-card 
-you can start connecting the WiFi dev board to your computer with usb cable.
+you can with start connecting the WiFi dev board to your computer with usb cable.
 
 You need to flash the WiFi dev board.
 
